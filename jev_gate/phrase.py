@@ -24,7 +24,7 @@ class Phrase:
 
     def _unprefixed(self, words: list[str]) -> list[str]:
         if words[:1] in (["test"], ["tests"]):
-            words = words[1:]
+            return words[1:]
         if words[-1:] in (["test"], ["tests"]):
             words = words[:-1]
         return words
